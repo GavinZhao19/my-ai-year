@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>My AI Year · 两种用法</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#202c26;font:15px/1.7 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif}header,main,footer{max-width:1020px;width:92%;margin:auto}header,footer,.row,.brand,.tabs,.cards,.top{display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:580;font-size:19px;letter-spacing:-.45px;gap:10px}.small,footer{color:#5e6e63;font-size:13px}header{height:72px;border-bottom:1px solid #dce0d7}button{cursor:pointer;border:0;font:inherit;color:inherit;background:none;padding:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}:focus-visible{outline:3px solid #ffab88;outline-offset:3px}h1{font-size:clamp(30px,3.5vw,41px);font-weight:550;letter-spacing:-1.5px;margin:0;line-height:1.3}.top{margin:40px 0 27px}.kicker{font:12px ui-monospace,monospace;letter-spacing:1px;color:#9f482d;margin-bottom:9px}.tabs{padding:5px;border-radius:14px;gap:4px;background:#e7ebe3}.tabs button{padding:8px 23px;border-radius:10px;font-weight:500;color:#536459}.tabs button[aria-pressed=true]{background:#20392d;color:white;box-shadow:0 2px 5px #11291010}.tabs button:hover:not([aria-pressed=true]){background:#f1f3ee}.cards{gap:16px;align-items:stretch;margin:0 0 24px}.tile{flex:1;padding:20px 22px;border-radius:16px;overflow:hidden;position:relative;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px}.tile h2{font-weight:520;font-size:18px;margin:0 0 3px}.tile p{font-size:13px;margin:0;opacity:.83}.tile svg{flex:none;max-width:30%;width:69px}.one{background:#fffcf5;color:#44372d;border:1px solid #e7e3d7}.two{background:#142a30;color:#c0ffe8}.three{background:#c6e3f6;color:#1c3941}.box{background:#fffffc;border:1px solid #dbded4;box-shadow:0 6px 28px #1c2d2104;border-radius:19px;padding:24px 28px}.row{padding-bottom:16px;border-bottom:1px solid #e5e8df}#lead{font-size:16px;font-weight:500;margin:0}#hint{font-size:13px;color:#637269;line-height:1.65;margin:4px 0 0}#copy{display:flex;align-items:center;justify-content:center;gap:10px;padding:11px 20px;border-radius:11px;background:#126444;color:white;min-width:151px;font-weight:480;white-space:nowrap}#copy:hover{background:#104b34}#text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;font-weight:400;margin:17px 0 0;font-family:inherit;line-height:1.85;color:#34423b;user-select:all}#note{font-size:13px;color:#a94b2c;margin:12px 0 0}#note:empty{display:none}footer{padding:16px 2px 40px}.foot{display:flex;gap:20px}
+@media(max-width:885px){.tile{padding:17px}.tile svg{max-width:24%}.tile p{font-size:12px}.tile h2{font-size:16px}.cards{gap:10px}.box{padding:19px 21px}}
+@media(max-width:715px){.top{flex-direction:column;align-items:stretch;gap:20px;margin:24px 0 18px}.tabs button{flex:1;padding:6px 5px}.tile{display:block;text-align:center;padding:13px 3px}.tile svg{max-width:100%;height:43px;width:54px;display:block;margin:7px auto 0}.tile h2{margin:0;font-size:14px}.tile p{display:none}.cards{margin-bottom:16px}.box{padding:15px 16px}.row{align-items:stretch;flex-direction:column;gap:13px}.brand{font-size:17px}header{height:60px}#text{font-size:14px;line-height:1.8}footer{align-items:start;flex-direction:column;gap:9px}.small{font-size:12px}.kicker{font-size:11px}#copy{width:100%}}
+@media(max-width:365px){.tile h2{font-size:12px}.brand{font-size:16px}.cards{gap:6px}}
+</style></head>
+<body>
+<header><div class="brand"><svg width="32" height="28" viewBox="0 0 34 29" aria-hidden="true"><rect width="34" height="29" rx="7" fill="#242b28"/><rect x="6" y="15" width="5" height="8" rx="1.7" fill="#fff"/><rect x="14.5" y="10" width="5" height="13" rx="1.7" fill="#6be3b1"/><rect x="23" y="5" width="5" height="18" rx="1.7" fill="#ff925b"/></svg>My AI Year</div><span class="small">离线 HTML　/　高清 PNG</span></header>
+<main>
+<div class="top"><div><div class="kicker">MY AI YEAR　/　06</div><h1>我的 AI 用量年报</h1></div><div class="tabs" role="group" aria-label="选择生成方式"><button id="p" aria-pressed="true">纯 Prompt</button><button id="s" aria-pressed="false">GitHub Skill</button></div></div>
+<div class="cards">
+<section class="tile one"><div><h2>年度成绩单</h2><p>总量、日月峰值与三榜</p></div><svg aria-hidden="true" viewBox="0 0 72 64" fill="none"><path d="M11 3q0 10-10 10 10 0 10 10 0-10 10-10Q11 13 11 3" fill="#c14924"/><path d="M24 14h36" stroke="#55443a" stroke-width="4"/><path d="M7 34h47M7 45h32M7 56h37" stroke="#ba502d" stroke-width="5"/><path d="M59 34h7M48 45h18M53 56h13" stroke="#dbcbb8" stroke-width="5"/></svg></section>
+<section class="tile two"><div><h2>终端年报</h2><p>热力图、月趋势与占比</p></div><svg aria-hidden="true" viewBox="0 0 72 64"><path d="M3 6l7 6-7 6m11 0h11" fill="none" stroke="#81e1ba" stroke-width="3"/><path d="M6 57V47m10 10V39m10 18V27m10 30V40m10 17V32m10 25V20" stroke="#7be1b9" stroke-width="6"/><path d="M66 57V7" stroke="#80c9fc" stroke-width="6"/></svg></section>
+<section class="tile three"><div><h2>AI 玩家图鉴</h2><p>工具卡片与年度成就</p></div><svg aria-hidden="true" viewBox="0 0 72 64"><g fill="#fff3d6" stroke="#203139" stroke-width="2"><rect x="3" y="4" width="30" height="24" rx="4" fill="#ffdf5f"/><rect x="5" y="34" width="30" height="24" rx="4"/><rect x="39" y="4" width="30" height="24" rx="4"/><rect x="41" y="34" width="30" height="24" rx="4"/></g><path d="M17 7l2 6 7 1-5 4 1 6-5-3-5 3 1-6-5-4 7-1z" fill="#bb431e"/><path d="M44 12h18M10 42h13M46 42h19" stroke="#1a373a" stroke-width="3"/><path d="M44 20h13M10 50h18M46 50h13" stroke="#d85a3c" stroke-width="3"/></svg></section>
+</div>
+<div class="box"><div class="row"><div><p id="lead"></p><p id="hint"></p></div>
+<button id="copy"><svg width="17" height="17" viewBox="0 0 17 17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="6" width="9" height="9" rx="2"/><path d="M11 4V3q0-1-1-1H3q-1 0-1 1v7q0 1 1 1h1"/></svg><span id="action"></span></button></div>
+<div id="text" tabindex="0"></div><p id="note" role="status"></p></div>
+</main>
+<footer><span>原始记录留在电脑上，分享前请检查日期与型号。</span><span id="by" class="small"></span></footer>
+<script>
+const content={"p":"请做我的中文 AI 年报。能操作电脑就直接统计、制图。没有权限或没找到用量，先问我用过哪些工具，指导我导出脱敏数据，等我提供后再做。\n\n从元旦到现在，按当地日期盘点 AI 工具。脚本批量查下面的线索，主动补查清单外的应用、CLI、插件、多账号、自定义目录和卸载残留。\n• Codex、Claude Code、Antigravity（AGY）、Gemini CLI、GitHub Copilot CLI、Copilot Chat、Cursor、ZCode、Qoder CLI、Qoder CN、Qoder Desktop、Qoder IDE、QoderWork。\n• OpenCode、OpenClaw、OpenHarness、Hermes、Pi、Oh My Pi、Prime Agent、DeepSeek Harness、MiMoCode、Qwen Code、Kimi Code、MiniMax Code、Grok Build、Command Code、Muse Code。\n• WorkBuddy、WorkBuddy Intl.（WorkBuddy AI）、CodeBuddy Code、Devin、Windsurf、Trae、通义灵码、DevEco、iFlow、Cline、Roo Code、Kilo Code、Amp、Droid、Goose、Codebuff、Aider、Continue、Augment、Kiro、Zed、Warp。\n• 千问办公、豆包工作／豆包办公（Doubao Work）、ChatGPT、Claude、Gemini、Grok Bot、Muse、Skydive、DeepSeek、Kimi、元宝、文心一言、飞书、钉钉、Microsoft Copilot、Ollama、LM Studio、Cherry Studio。\n\n自写脚本只读计量元数据，只打印字段名和汇总。不读对话、凭据、程序二进制、旧报告、代理账本或备份，不用统计成品、不造数、不上传日志。按请求去重，累计取增量，缓存和推理各计一次。\nCodex 的 sessions 和 archived_sessions 都要递归读 *.jsonl 和 *.jsonl.zst（含多帧）。分别核对发现和读取的文件数。token_usage_record 按 response_id 去重，输入＋输出已含缓存与推理。token_count 仅补未配对的 last_token_usage，只有 total_tokens 时也要计入。相同累计位置和用量的父子分叉快照只算一次。\nQoder 项目及千问办公 JSONL 取助手消息 usage 的输入＋输出，已含缓存。Qoder 合并 logs 的 model.response.completed，按请求 ID 取最大值一次，不叠加压缩摘要。共用 projects 的 CLI 和新版桌面归为 Qoder CLI，独立库另计。千问办公补查 qwenwork.db，按消息去重。\nClaude Code 按消息 ID 去重，缺失时用 requestId 或 uuid，缓存读写另加。ZCode 查 model_usage。DeepSeek Harness 查 .dsh 的压缩会话，OpenHarness 看会话用量，Hermes 看 state.db。\nAGY 跨库合并 gen_metadata 和 steps。常见 protobuf 用量在生成记录的 1→4、步骤元数据的 9，按字段 7 去重，2 新输入＋5 缓存＋9 思考＋10 回复，缺回复时输出取 3 和 9 较大值。优先生成时间 1→9→4→1，缺失用关联步骤 1→1，型号看 1→19。\n\n交付可离线查看和下载原图的 HTML，加三张 1080×1440 中文 PNG。\n① 年度成绩单。全年 Token 最醒目，列最高日和月及各自用量。Harness、Agent 角色、模型分三榜，按 Token 降序列全名和用量，写种类数，突出第一。只认明确角色，按职责合并，主 Agent 单列，实例另计。合并模型别名，排除路由、昵称、ID 和未知项，标注覆盖率。\n② 终端年报。深色热力图、月趋势、工具占比和峰值。\n③ AI 玩家图鉴。每款工具一张卡，列用量、活跃天数、年内首次记录、模型数和真实成就。\n\n风格自选，多留白，少粗体，大数用万、亿、万亿，放不下就续页。HTML 列总量、各工具、峰值的精确整数与统计口径，按工具、日、月分别核对总量。未知角色或型号的用量保留在总量中。仅有安装、时长、次数或积分的单列缺口，不估算 Token。检查中文、重叠和裁切后给我文件。","s":"请用 npx skills add https://github.com/GavinZhao19/my-ai-year --skill my-ai-year 把这个 Skill 安装到当前项目，检查脚本后直接调用，只读统计我今年的 AI 用量，生成年度成绩单、终端年报、AI 玩家图鉴三张 PNG 和离线 HTML。"},by=id=>document.getElementById(id)
+let mode=location.hash==='#skill'?'s':'p',timer
+const hosted=location.protocol==='https:'&&location.hostname==='gavinzhao19.github.io'&&location.pathname.replace(/index\.html$/,'')==='/my-ai-year/'
+function choose(k){
+ clearTimeout(timer);mode=k
+ for(const key of ['p','s'])by(key).setAttribute('aria-pressed',String(key===mode))
+ const skill=k==='s'
+ by('lead').textContent=skill?'在电脑上生成我的年报':'复制全文，发给你常用的 AI。'
+ by('hint').textContent=skill?'手机扫码后，复制安装指令发到电脑，再交给 Codex 或 Qoder。自动查找 28 个来源，需要 Node.js 24 和 npm。':'提供 68 项排查线索，继续找清单外的工具。无法读文件时先引导导出。'
+ by('text').textContent=content[k]
+ by('action').textContent=skill?(hosted?'复制安装指令':'复制安装文案'):'复制 Prompt'
+ by('note').textContent=skill?(hosted?'直接下载无二维码原图，或选择带码分享版。二维码只打开此页。':'预览中。私有仓库仅限已获授权的账号安装。'):''
+ by('by').textContent=skill?'GitHub Skill':'纯 Prompt'
+}
+for(const k of ['p','s'])by(k).onclick=()=>choose(k)
+by('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(by('text').textContent)}
+ catch{
+  const selection=getSelection();selection.removeAllRanges();const r=document.createRange();r.selectNodeContents(by('text'));selection.addRange(r)
+  let copied=false;try{copied=document.execCommand('copy')}catch{}
+  if(!copied){by('action').textContent='已选中，请复制';return}
+  selection.removeAllRanges()
+ }
+ by('action').textContent='已复制';clearTimeout(timer);timer=setTimeout(()=>choose(mode),2200)
+}
+choose(mode)
+</script></body></html>

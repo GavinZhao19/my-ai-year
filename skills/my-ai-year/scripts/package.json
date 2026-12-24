@@ -1,0 +1,8 @@
+{
+  "name": "my-ai-year-render",
+  "version": "6.0.0",
+  "private": true,
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "我的 AI 用量年报"
+  short_description: "统计年度 Token、日月峰值和 Harness、Agent 角色、模型全榜，生成三款年报图"
+  default_prompt: "请用 $my-ai-year 重新扫描这台电脑今年的 AI 用量，给我三张年报图和离线网页。"
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,1 @@
+请用 npx skills add https://github.com/GavinZhao19/my-ai-year --skill my-ai-year 把这个 Skill 安装到当前项目，检查脚本后直接调用，只读统计我今年的 AI 用量，生成年度成绩单、终端年报、AI 玩家图鉴三张 PNG 和离线 HTML。

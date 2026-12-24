@@ -1,0 +1,20 @@
+请做我的中文 AI 年报。能操作电脑就直接统计、制图。没有权限或没找到用量，先问我用过哪些工具，指导我导出脱敏数据，等我提供后再做。
+
+从元旦到现在，按当地日期盘点 AI 工具。脚本批量查下面的线索，主动补查清单外的应用、CLI、插件、多账号、自定义目录和卸载残留。
+• Codex、Claude Code、Antigravity（AGY）、Gemini CLI、GitHub Copilot CLI、Copilot Chat、Cursor、ZCode、Qoder CLI、Qoder CN、Qoder Desktop、Qoder IDE、QoderWork。
+• OpenCode、OpenClaw、OpenHarness、Hermes、Pi、Oh My Pi、Prime Agent、DeepSeek Harness、MiMoCode、Qwen Code、Kimi Code、MiniMax Code、Grok Build、Command Code、Muse Code。
+• WorkBuddy、WorkBuddy Intl.（WorkBuddy AI）、CodeBuddy Code、Devin、Windsurf、Trae、通义灵码、DevEco、iFlow、Cline、Roo Code、Kilo Code、Amp、Droid、Goose、Codebuff、Aider、Continue、Augment、Kiro、Zed、Warp。
+• 千问办公、豆包工作／豆包办公（Doubao Work）、ChatGPT、Claude、Gemini、Grok Bot、Muse、Skydive、DeepSeek、Kimi、元宝、文心一言、飞书、钉钉、Microsoft Copilot、Ollama、LM Studio、Cherry Studio。
+
+自写脚本只读计量元数据，只打印字段名和汇总。不读对话、凭据、程序二进制、旧报告、代理账本或备份，不用统计成品、不造数、不上传日志。按请求去重，累计取增量，缓存和推理各计一次。
+Codex 的 sessions 和 archived_sessions 都要递归读 *.jsonl 和 *.jsonl.zst（含多帧）。分别核对发现和读取的文件数。token_usage_record 按 response_id 去重，输入＋输出已含缓存与推理。token_count 仅补未配对的 last_token_usage，只有 total_tokens 时也要计入。相同累计位置和用量的父子分叉快照只算一次。
+Qoder 项目及千问办公 JSONL 取助手消息 usage 的输入＋输出，已含缓存。Qoder 合并 logs 的 model.response.completed，按请求 ID 取最大值一次，不叠加压缩摘要。共用 projects 的 CLI 和新版桌面归为 Qoder CLI，独立库另计。千问办公补查 qwenwork.db，按消息去重。
+Claude Code 按消息 ID 去重，缺失时用 requestId 或 uuid，缓存读写另加。ZCode 查 model_usage。DeepSeek Harness 查 .dsh 的压缩会话，OpenHarness 看会话用量，Hermes 看 state.db。
+AGY 跨库合并 gen_metadata 和 steps。常见 protobuf 用量在生成记录的 1→4、步骤元数据的 9，按字段 7 去重，2 新输入＋5 缓存＋9 思考＋10 回复，缺回复时输出取 3 和 9 较大值。优先生成时间 1→9→4→1，缺失用关联步骤 1→1，型号看 1→19。
+
+交付可离线查看和下载原图的 HTML，加三张 1080×1440 中文 PNG。
+① 年度成绩单。全年 Token 最醒目，列最高日和月及各自用量。Harness、Agent 角色、模型分三榜，按 Token 降序列全名和用量，写种类数，突出第一。只认明确角色，按职责合并，主 Agent 单列，实例另计。合并模型别名，排除路由、昵称、ID 和未知项，标注覆盖率。
+② 终端年报。深色热力图、月趋势、工具占比和峰值。
+③ AI 玩家图鉴。每款工具一张卡，列用量、活跃天数、年内首次记录、模型数和真实成就。
+
+风格自选，多留白，少粗体，大数用万、亿、万亿，放不下就续页。HTML 列总量、各工具、峰值的精确整数与统计口径，按工具、日、月分别核对总量。未知角色或型号的用量保留在总量中。仅有安装、时长、次数或积分的单列缺口，不估算 Token。检查中文、重叠和裁切后给我文件。

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>My AI Year · 我的 AI 用量年报</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header><div class="wrap row">
+<a class="brand" href="#top" aria-label="My AI Year"><svg width="34" height="29" viewBox="0 0 34 29" aria-hidden="true"><rect width="34" height="29" rx="7" fill="#242b28"/><rect x="6" y="15" width="5" height="8" rx="1.7" fill="#fff"/><rect x="14.5" y="10" width="5" height="13" rx="1.7" fill="#6be3b1"/><rect x="23" y="5" width="5" height="18" rx="1.7" fill="#ff925b"/></svg>My AI Year</a>
+<div class="row tiny"><span class="status">本机记录</span></div>
+</div></header>
+<main class="wrap" id="top">
+<section id="empty" hidden>空白模板不含个人数据。请从 Skill 或 Prompt 生成你的年报。</section>
+<section id="numbers" hidden>
+ <div class="lede"><div><div id="date" class="mono"></div><h1 id="total"></h1><p id="counts"></p></div>
+ <div class="peaks" id="peaks"></div></div>
+</section>
+<section id="work" hidden>
+ <div class="row bar"><div><h2 id="collection">三张年报</h2><span id="kind"></span></div>
+ <div class="row controls"><label id="withQr"><input aria-label="带二维码" id="qr" type="checkbox"><span></span>带二维码</label><label><input aria-label="隐藏型号" id="mask" type="checkbox"><span></span>隐藏型号</label><button class="outlined" id="saveAll">打包下载</button></div></div>
+ <p id="gaps" role="status" hidden></p>
+ <p id="qrHint" role="status" hidden></p>
+ <div id="gallery"></div>
+ <div class="row after"><span id="measure"></span><span>1080 × 1440 &nbsp; · &nbsp; PNG</span></div>
+ <details id="breakdown"><summary>核对用量与统计范围</summary><div id="exact"></div><div id="ranks"></div>
+ <p>三榜使用同一批 Token，不能相加。覆盖率只针对已经计入的 Token。没有记录的日期也可能使用过 AI。</p><div id="sources"></div><div id="scope" hidden></div><p>个人 HTML 和 JSON 含完整统计，请在分享前检查型号和日期。</p><button class="outlined" id="saveData">保存个人汇总 JSON</button></details>
+</section>
+<footer class="row"><span>My AI Year &nbsp; / &nbsp; 06</span><span>年报在本机生成。分享图片前请核对数字、日期和型号。</span></footer>
+</main>
+<dialog id="lightbox"><div class="row"><h2 id="largeTitle"></h2><button data-close aria-label="关闭预览">×</button></div><img id="preview" alt="海报原图"><div class="row"><button id="prev" class="plain">← 上一张</button><button id="saveOne" class="primary">保存 PNG ↓</button><button id="next" class="plain">下一张 →</button></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script type="application/json" id="report-data">null</script>
+<script type="text/plain" id="notices">/*NOTICES*/</script>
+<script id="app">/*JS*/</script>
+</body></html>

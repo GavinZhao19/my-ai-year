@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.qa/
+我的AI年报.html
+用量汇总.json
+核对记录.json
+*.png

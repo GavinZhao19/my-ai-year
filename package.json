@@ -1,0 +1,23 @@
+{
+  "name": "my-ai-year",
+  "version": "6.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "My AI Year · 从多种 AI 编程工具的计量生成个人年报",
+  "engines": {
+    "node": ">=22.15.0 <23 || >=23.8.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "5.3.1",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@napi-rs/canvas": "1.2.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "qrcode-generator": "2.0.4"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}
