@@ -3984,7 +3984,7 @@ var stringToBytes = qrcode.stringToBytes;
 // shared/share-link.mjs
 var shareLink = Object.freeze({
   url: "https://gavinzhao19.github.io/my-ai-year/#skill",
-  preview: true
+  preview: false
 });
 
 // scripts/skill-qr.mjs

@@ -2,6 +2,8 @@
 
 今年用了多少 Token？哪天最多？和你合作过的工具、Agent 角色和模型有哪些？两种用法，三张中文年报和一份离线网页。
 
+[打开安装页](https://gavinzhao19.github.io/my-ai-year/#skill) · [复制纯 Prompt](https://gavinzhao19.github.io/my-ai-year/) · [查看统计范围](COVERAGE.md)
+
 ## 让 AI 安装并生成
 
 复制下面这句话，发给能执行本机命令的 Codex 或 Qoder。首次使用请先看一眼 [Skill 说明与代码](skills/my-ai-year/)，确认可读取的工具范围。建议使用 Node.js 24 和 npm。
@@ -27,9 +29,9 @@ npx skills add GavinZhao19/my-ai-year --skill my-ai-year -a codex
 npx skills add GavinZhao19/my-ai-year --skill my-ai-year -a qoder
 ```
 
-选择当前项目范围，安装后在新会话调用 `my-ai-year`。Codex 可用 `$my-ai-year` 显式调用。Qoder CLI 可运行 `/skills reload`。如果旧版 Qoder 未发现共享目录，可把完整的 [skills/my-ai-year](skills/my-ai-year) 复制到项目下的 `.qoder/skills/my-ai-year/`。
+选择当前项目范围，安装后在新会话调用 `my-ai-year`。Codex 可用 `$my-ai-year` 显式调用。Qoder CLI 可运行 `/skills reload`。如果 Qoder 未发现共享目录，可把完整的 [skills/my-ai-year](skills/my-ai-year) 复制到项目下的 `.qoder/skills/my-ai-year/`。
 
-安装命令只准备技能文件。生成时会在临时目录安装锁定版本的绘图依赖，需要可用的 npm 缓存或网络。若仓库仍为私有，只有具备访问权限且 Git 已登录的用户才能下载安装。
+安装命令只准备技能文件。生成时会在临时目录安装锁定版本的绘图依赖，需要可用的 npm 缓存或网络。
 
 </details>
 
