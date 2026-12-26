@@ -404,7 +404,6 @@ var Collector = class {
     this.options = options;
     this.stats = emptySource(id);
     this.seen = /* @__PURE__ */ new Map();
-    this.raw = 0;
   }
   put({ time, session, key, fields, model, parts, agent, skill, precise = true }) {
     if (!fields) return;
@@ -431,7 +430,7 @@ var Collector = class {
       this.stats.invalid++;
       return;
     }
-    const id = key || "n:" + this.raw++;
+    const id = key == null || key === "" ? /* @__PURE__ */ Symbol() : key;
     const prev = this.seen.get(id);
     if (prev) {
       this.stats.removed++;

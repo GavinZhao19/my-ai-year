@@ -67,3 +67,7 @@ npx skills add GavinZhao19/my-ai-year --skill my-ai-year -a qoder
 - 生成真实报告后运行 `npm run verify -- "本轮年报目录"`，复核各工具每日用量、峰值、原图尺寸、摘要和 HTML 内嵌图片。
 - 两次对账应使用相同来源和带时区的截止时刻。直接告诉助手需要统计到哪一秒。纯 Prompt 不依赖仓库，测试时请在空目录逐次执行，不要将其他轮的报告提供给模型。
 - 若仓库更名，请同步更新 `INSTALL.txt`、`shared/share-link.mjs` 和上面的示例，重新构建。代码采用 [MIT](LICENSE)，资源说明见 [第三方许可](THIRD_PARTY.md)。
+
+## 开发和回归测试
+
+运行 `npm test` 可用合成数据检查时间边界、流式去重和 CSV 导入，不读取个人会话。修改源码后运行 `npm ci`、`npm run build` 和 `npm run check`，并一同提交重新构建的 Skill 脚本。

@@ -17,7 +17,8 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/check.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check.mjs && npm test",
     "verify": "node scripts/verify.mjs"
   }
 }
